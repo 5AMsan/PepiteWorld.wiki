@@ -10,7 +10,7 @@ Sans cette valeur, la liste déroulante de sélection du FontSampler lors de l'�
 
 ### Ajouter un police pour le logo
 Ajouter les fichiers de la typo dans le dossier `dist/fonts.
-Elle doit s'appeler "Pepite-Logo#". Le fichier OTF fait foi. Sans lui pas de prise en compte. On peut s'entendre là-dessus, mais il faut un fichier de référence, même un fichier bidon qui activerait la font.
+Elle doit s'appeler "Pepite-Logo#". Le fichier OTF fait foi.
 
 Ensuite il faut ajouter la config de la font dans les css personnaliser : 
 ```
