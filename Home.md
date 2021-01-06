@@ -22,5 +22,6 @@ Ensuite il faut ajouter la config de la font dans les css personnaliser :
     font-style: normal;
 }
 ```
+Declarer toutes les variantes d'URL nécessaire à cet androit.
 
 Le reste est gérer côté serveur.
