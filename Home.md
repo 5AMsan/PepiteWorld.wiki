@@ -28,4 +28,4 @@ Le reste est gérer côté serveur.
 
 ### Catégorie des éditions
 
-On les administre depuis la page d'options [ACF du champ](https://www.pepite.world/wp-admin/post.php?post=848&action=edit) en éditant le champ "Catégorie"
+On les administre depuis la page d'options [ACF du groupe de champs](https://www.pepite.world/wp-admin/post.php?post=848&action=edit) en éditant le champ "Catégorie"
