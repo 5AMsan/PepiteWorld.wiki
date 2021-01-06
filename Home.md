@@ -8,6 +8,10 @@ une image trop large (sortant de la zone d'affichage) sera forcément rognée.
 Lorsque que l'on crée un FontSampler, ne pas oublier d'ajoute le texte 'Initial' dans les options (qui passent donc en "Custom"). Une fois le FontSampler créé, on peut ajouter ce champ via l'action "Edit set".
 Sans cette valeur, la liste déroulante de sélection du FontSampler lors de l'édition d'une font restera vide.
 
+Lorsqu'on ajoute une font, penser à remplir tous les champs pour les différentes option de la police :
+ - Liens (x3)
+ - Texte de support
+
 ### Ajouter un police pour le logo
 Ajouter les fichiers de la typo dans le dossier `dist/fonts.
 Elle doit s'appeler "Pepite-Logo#". Le fichier OTF fait foi.
