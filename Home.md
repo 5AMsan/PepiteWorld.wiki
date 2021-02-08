@@ -25,6 +25,9 @@ Ensuite il faut ajouter la config de la font dans les css personnaliser :
     font-weight: normal;
     font-style: normal;
 }
+
+Attention : Indiquer l'adresse complète du lien : https://www.pepite.world/wp-content/themes/pepite-world/dist/fonts/...
+
 ```
 Declarer toutes les variantes d'URL nécessaire à cet androit.
 
